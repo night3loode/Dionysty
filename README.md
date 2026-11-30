@@ -1,8 +1,11 @@
 # Dionysty
 
-Live-code baseline of Dionysty, synced from production on 2026-11-25.
+Live-code baseline of Dionysty. Website synced from production on 2026-11-30 (deployment b3fc94e0); Worker on 2026-11-25.
 
-- `index.html`, `house/`, `app/`, `assets/`: the Cloudflare Pages site (https://dionysty.pages.dev). Pages deploys come from a direct upload, not from this repo, so changes here do not go live on their own.
+**New here? Read [`HANDOFF.md`](HANDOFF.md) first.**
+
+- `index.html`, `house/`, `app/`, `assets/`, `fx/`, `starlab/`: the website. Live at https://dionysty.pages.dev (Cloudflare Pages, direct upload — changes here do not go live on their own). Test copy at https://night3loode.github.io/Dionysty/, published automatically from `main`.
+- `src/` + `tools/`: sources and build/serve/stage scripts for the WebGL sky and Star Lab (`npm run build`).
 - `worker/worker.js`: the Cloudflare Worker backend (D1 database, Telegram bot, cron).
 
 ## Rules for changes
