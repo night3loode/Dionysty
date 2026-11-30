@@ -1,0 +1,23 @@
+# LIVE SITE: publishes main to https://dionysty.pages.dev — MANUAL ONLY.
+# Inert until the founder adds two repo secrets: CLOUDFLARE_API_TOKEN (Pages:Edit) and CLOUDFLARE_ACCOUNT_ID.
+# Only run after the founder has checked the GitHub test site and said "ship it".
+name: Ship to live (Cloudflare Pages)
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type SHIP to publish main to dionysty.pages.dev'
+        required: true
+jobs:
+  ship:
+    if: ${{ github.event.inputs.confirm == 'SHIP' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node tools/stage.mjs
+      - run: npx --yes wrangler@3 pages deploy dist --project-name dionysty --branch main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
