@@ -1,0 +1,13 @@
+{
+  "name": "dionysty-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build-fx.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "0.187.0"
+  }
+}

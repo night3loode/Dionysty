@@ -30,5 +30,5 @@ function show(m){box.style.display='block';box.textContent='The Star Lab could n
 window.addEventListener('error',function(e){show((e.message||'script error')+(e.filename?' ('+e.filename.split('/').pop()+':'+e.lineno+')':''))});
 window.addEventListener('unhandledrejection',function(e){show(String(e.reason&&e.reason.message||e.reason))});
 setTimeout(function(){if(!window.__labReady)show('the 3D engine did not load. '+(!!window.WebGL2RenderingContext?'WebGL2 is available.':'This browser has no WebGL2.')+' '+navigator.userAgent)},9000)})()</script>
-<script type="module" src="/starlab/lab2.mjs?v=4"></script>
+<script type="module" src="lab2.mjs?v=4"></script>
 </body></html>

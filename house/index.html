@@ -52,11 +52,11 @@ nav .grow{flex:1}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(185,135,91,.6)}70%{box-shadow:0 0 0 12px rgba(185,135,91,0)}100%{box-shadow:0 0 0 0 rgba(185,135,91,0)}}
 
 /* frieze divider */
-.frieze{--h:clamp(64px,7vw,120px);height:var(--h);background:url(/assets/frieze-1.webp) repeat-x 0 0/auto 100%;border-block:1px solid var(--line);box-shadow:inset 0 14px 22px -12px rgba(0,0,0,.75),inset 0 -14px 22px -12px rgba(0,0,0,.75);filter:brightness(.88) saturate(.95);animation:procession 160s linear infinite;margin:0}
-.frieze.alt{background-image:url(/assets/frieze-2.webp);animation:procession2 160s linear infinite reverse}
+.frieze{--h:clamp(64px,7vw,120px);height:var(--h);background:url(../assets/frieze-1.webp) repeat-x 0 0/auto 100%;border-block:1px solid var(--line);box-shadow:inset 0 14px 22px -12px rgba(0,0,0,.75),inset 0 -14px 22px -12px rgba(0,0,0,.75);filter:brightness(.88) saturate(.95);animation:procession 160s linear infinite;margin:0}
+.frieze.alt{background-image:url(../assets/frieze-2.webp);animation:procession2 160s linear infinite reverse}
 @keyframes procession{to{background-position:calc(var(--h) * -12.5) 0}}
 @keyframes procession2{to{background-position:calc(var(--h) * -12.6316) 0}}
-.navfrieze{height:clamp(18px,2.2vw,28px);background:url(/assets/frieze-1.webp) repeat-x center 0/auto 100%;border-top:1px solid var(--line);filter:brightness(.85)}
+.navfrieze{height:clamp(18px,2.2vw,28px);background:url(../assets/frieze-1.webp) repeat-x center 0/auto 100%;border-top:1px solid var(--line);filter:brightness(.85)}
 .pr li{overflow:hidden}
 .pr .niche{float:left;width:60px;height:auto;margin:2px 18px 4px 0;border-radius:4px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
 
@@ -128,7 +128,7 @@ footer .wm{height:auto;stroke:var(--blush);stroke-width:4;stroke-linejoin:round}
 
 /* v8 · the doorway */
 .hero .ph{position:absolute;inset:0;display:block}.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 62%;display:block}
-.hero .diyas{position:absolute;inset:0;pointer-events:none;background:url(/assets/v1/legacy/diyas.webp) center 30%/min(1180px,150%) auto no-repeat;mix-blend-mode:screen;opacity:.7;animation:diya 9s ease-in-out infinite alternate}
+.hero .diyas{position:absolute;inset:0;pointer-events:none;background:url(../assets/v1/legacy/diyas.webp) center 30%/min(1180px,150%) auto no-repeat;mix-blend-mode:screen;opacity:.7;animation:diya 9s ease-in-out infinite alternate}
 @keyframes diya{from{opacity:.5;transform:translateY(0)}to{opacity:.85;transform:translateY(-12px)}}
 .hero .veil{z-index:1;background:linear-gradient(180deg,rgba(26,12,17,.4) 0%,rgba(26,12,17,.08) 28%,rgba(26,12,17,.72) 64%,var(--ink) 100%)}
 .hero h1,.hero .when{text-shadow:0 2px 26px rgba(0,0,0,.8)}
@@ -139,22 +139,22 @@ footer .wm{height:auto;stroke:var(--blush);stroke-width:4;stroke-linejoin:round}
 
 <nav aria-label="Main">
   <div class="wrap">
-    <a href="/" aria-label="DIONYSTY home"><svg class="wm" viewBox="0 0 3220 392" role="img" aria-label="DIONYSTY"><use href="#wm"/></svg></a>
+    <a href="../" aria-label="DIONYSTY home"><svg class="wm" viewBox="0 0 3220 392" role="img" aria-label="DIONYSTY"><use href="#wm"/></svg></a>
     <span class="grow"></span>
-    <a class="meet" href="/app/#meet">Meet</a>
+    <a class="meet" href="../app/#meet">Meet</a>
   </div>
   <div class="navfrieze" aria-hidden="true"></div>
 </nav>
 
 <header class="hero">
-  <picture class="ph" aria-hidden="true"><source media="(max-width:640px)" srcset="/assets/v1/hero-mobile-4x5.webp"><source media="(max-width:1100px)" srcset="/assets/v1/hero-tablet-4x3.webp"><img src="/assets/v1/hero-desktop-16x9.webp" alt="" fetchpriority="high" width="1672" height="940"></picture><div class="diyas" aria-hidden="true"></div>
+  <picture class="ph" aria-hidden="true"><source media="(max-width:640px)" srcset="../assets/v1/hero-mobile-4x5.webp"><source media="(max-width:1100px)" srcset="../assets/v1/hero-tablet-4x3.webp"><img src="../assets/v1/hero-desktop-16x9.webp" alt="" fetchpriority="high" width="1672" height="940"></picture><div class="diyas" aria-hidden="true"></div>
   <div class="veil"></div>
   <div class="txt">
     <div class="eyebrow">DIONYSTY presents · The First House</div>
     <h1>Two nights. One house. <em>Fifty people</em> at most.</h1>
     <p class="when">Friday 18 to Sunday 20 December 2026</p>
     <p class="sub">Delhi NCR · Invitation only · 18+</p>
-    <a class="cta" href="/app/#meet">✦ Ask Starlove for a place</a><a class="cta ghost" href="/">What is DIONYSTY</a>
+    <a class="cta" href="../app/#meet">✦ Ask Starlove for a place</a><a class="cta ghost" href="../">What is DIONYSTY</a>
     <div><span class="status"><span class="dot" aria-hidden="true"></span>Full details coming soon. The guest list is open.</span></div>
   </div>
 </header>
@@ -248,7 +248,7 @@ footer .wm{height:auto;stroke:var(--blush);stroke-width:4;stroke-linejoin:round}
         <li><div><h3>Your invitation</h3><p>We send you the details, the address and your door pass. The pass changes every 30 seconds, so it only works for you.</p></div></li>
       </ol>
       <p style="margin-top:18px;font-size:14px">For now, men join through a member's vouch. Women, non-binary people and couples can say hello directly.</p>
-      <p style="margin-top:22px"><a class="cta" href="/app/#meet">✦ Ask Starlove for a place</a></p>
+      <p style="margin-top:22px"><a class="cta" href="../app/#meet">✦ Ask Starlove for a place</a></p>
     </div>
     <aside class="care reveal">
       <div class="eyebrow">Care, always</div>
@@ -261,7 +261,7 @@ footer .wm{height:auto;stroke:var(--blush);stroke-width:4;stroke-linejoin:round}
         <li>A bed to rest in safely is never charged for.</li>
         <li>Leaving is always easy, and no one asks why.</li>
       </ul>
-      <p style="margin:16px 0 0;font-size:14px"><a href="/#charter">Read the Charter</a></p>
+      <p style="margin:16px 0 0;font-size:14px"><a href="../#charter">Read the Charter</a></p>
     </aside>
   </div>
 </section>
@@ -274,7 +274,7 @@ footer .wm{height:auto;stroke:var(--blush);stroke-width:4;stroke-linejoin:round}
     <h2>The rest is still being <em>prepared</em></h2>
     <p class="lede">We'll write to everyone on the guest list as each detail is ready.</p>
     <div class="tags"><span>The house</span><span>The artist</span><span>The price</span><span>What to bring</span></div>
-    <a class="cta" href="/app/#meet">✦ Ask Starlove for a place</a>
+    <a class="cta" href="../app/#meet">✦ Ask Starlove for a place</a>
   </div>
 </section>
 
@@ -291,5 +291,5 @@ if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add(
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
 els.forEach(function(e){io.observe(e)});})();
 </script>
-<script>(function(){try{if(!localStorage.getItem('dy_login'))return;var m=null;try{m=JSON.parse(localStorage.getItem('dy_me')||'null')}catch(e){}document.querySelectorAll('nav a.meet').forEach(function(a){a.textContent='Enter';a.setAttribute('aria-label','Enter your village')});var e=(location.pathname==='/'||location.pathname==='/index.html')&&document.querySelector('header .eyebrow');if(e&&m&&m.alias){e.textContent='Welcome home, '+m.alias+(m.room?' \u00b7 '+m.room:'')}}catch(x){}})();</script></body>
+<script>(function(){try{if(!localStorage.getItem('dy_login'))return;var m=null;try{m=JSON.parse(localStorage.getItem('dy_me')||'null')}catch(e){}document.querySelectorAll('nav a.meet').forEach(function(a){a.textContent='Enter';a.setAttribute('aria-label','Enter your village')});var e=!/\/(app|house|starlab)\//.test(location.pathname)&&document.querySelector('header .eyebrow');if(e&&m&&m.alias){e.textContent='Welcome home, '+m.alias+(m.room?' \u00b7 '+m.room:'')}}catch(x){}})();</script></body>
 </html>

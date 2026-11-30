@@ -1,6 +1,6 @@
 import {
 	Color
-} from '/fx/three.module.js';
+} from '../../three.module.js';
 import { Pass } from './Pass.js';
 
 /**
